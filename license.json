@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "issuedAt": 1796478120746,
+  "issuedAt": 1796478134503,
   "accounts": [
     {
       "username": "px-012f37",
@@ -12,7 +12,18 @@
       "devices": [],
       "note": "beyond627",
       "createdAt": 1796477810192
+    },
+    {
+      "username": "px-ea6bcc",
+      "salt": "679914492429e0e28e7439f086b49b29",
+      "iterations": 120000,
+      "passHash": "6163057fea82a675e27afbdbb4ead33bd64c7ec46012364f128bd596ebb20298",
+      "status": "active",
+      "deviceMode": "open",
+      "devices": [],
+      "note": "7GT",
+      "createdAt": 1796478134503
     }
   ],
-  "signature": "X7SyhfQKAeDiTdG0H+3kdr0ybq43YUJO4cGyQjuZR/f98hZ+0zmxTw+2yiYVgCoSJnBj/b7ePQcETTxfxb2cDg=="
+  "signature": "DIBkKi/dBh3PhrAkiCZOFAPo8nxvhSZ9QYujZH8I4tiHlAjoMzkHgUVj7fiKbqp5WBgvwDsNoInJfrURHScgBA=="
 }
