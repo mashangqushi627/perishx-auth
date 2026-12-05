@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "issuedAt": 1796476895383,
+  "issuedAt": 1796476897555,
   "accounts": [
     {
       "username": "px-78b7ad",
@@ -29,12 +29,12 @@
       "salt": "237b16f0aa3696b5e11ded88c5908f31",
       "iterations": 120000,
       "passHash": "3566b0489575255e0ee6a71737c1bb49638b10980d7be42304dd0321f4b713b5",
-      "status": "banned",
+      "status": "active",
       "deviceMode": "open",
       "devices": [],
       "note": "retry-test",
       "createdAt": 1796476887170
     }
   ],
-  "signature": "yhxrklx8qBYoCH7rbiGHtnhkEODFX3C9I7iWrno87fc/PpHqhuSpvmkiaX80GBRV0QmGELXmNBGXqWB7SidrCg=="
+  "signature": "oBzRnzqKFvxjWd+wCVr15BMNfeSPq5lwPjjqV/uprRdOiXAlmiakFtn0I1WHxlOHHDKRJDNbn4kEHAmJz9lGBQ=="
 }
