@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "issuedAt": 1796478134503,
+  "issuedAt": 1796478253304,
   "accounts": [
     {
       "username": "px-012f37",
-      "salt": "f95bc539bf184711fef7e783c50e2e46",
+      "salt": "07e0776c9925d626c1024d1eb45581e5",
       "iterations": 120000,
-      "passHash": "1d1f06006304fdd5ae84dafb480740205c345e7bf20c7bb1ee5d9938cc59ce39",
+      "passHash": "487301888c14f04b4379999b8e608da0749294f3b5ebd6bed4ac652b3f180fc1",
       "status": "active",
       "deviceMode": "open",
       "devices": [],
@@ -25,5 +25,5 @@
       "createdAt": 1796478134503
     }
   ],
-  "signature": "DIBkKi/dBh3PhrAkiCZOFAPo8nxvhSZ9QYujZH8I4tiHlAjoMzkHgUVj7fiKbqp5WBgvwDsNoInJfrURHScgBA=="
+  "signature": "cpsRTVi5gzTfR2SPg91kPVVT4GVHrrMMYcceeAl1YCV6rY02N7xOTdD2R/pAklSsN0q/VuFTiD58F5MpkrYdAQ=="
 }
