@@ -1,29 +1,13 @@
 {
   "version": 1,
-  "issuedAt": 1796478281645,
-  "accounts": [
-    {
-      "username": "px-012f37",
-      "salt": "461ecdcd56db8cb1f42537db98f2e90e",
-      "iterations": 120000,
-      "passHash": "057c3613b688a5cf9fe6155d1e6da8ad0ca5f2d10bc29a3c790e3db7393d9c21",
-      "status": "active",
-      "deviceMode": "open",
-      "devices": [],
-      "note": "beyond627",
-      "createdAt": 1796477810192
-    },
-    {
-      "username": "px-ea6bcc",
-      "salt": "679914492429e0e28e7439f086b49b29",
-      "iterations": 120000,
-      "passHash": "6163057fea82a675e27afbdbb4ead33bd64c7ec46012364f128bd596ebb20298",
-      "status": "active",
-      "deviceMode": "open",
-      "devices": [],
-      "note": "7GT",
-      "createdAt": 1796478134503
-    }
-  ],
-  "signature": "6N1GWdsOPb8U5gN+/YAjLdvRayHOOkQL3OALcCJDNSpklH2qPDJpW5uROgKw/U8T3tDDhVLr/0Y6QakmSFAMAg=="
+  "issuedAt": 1796478695161,
+  "accounts": [],
+  "signature": "+5XGS7POtRS0O7pUgz8uRtg5pDNXYFlUXsjkEgXD5XUzmoj6UZgY/HCWAamn1iPDVMAp5VwT+MYZOdCXc+hiCQ==",
+  "gate": {
+    "salt": "a74c728747665b46106a457d580fc104",
+    "iterations": 120000,
+    "passHash": "4407c4869c1b100a169383a4c35725e3b1748add150ca0a0aaaee72b83b2d14a",
+    "status": "active",
+    "updatedAt": 1796478695161
+  }
 }
