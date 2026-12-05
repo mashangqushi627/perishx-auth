@@ -1,18 +1,6 @@
 {
   "version": 1,
-  "issuedAt": 1796476913132,
-  "accounts": [
-    {
-      "username": "px-78b7ad",
-      "salt": "29b57b1c553bb7c23fbc6450665c7d7c",
-      "iterations": 120000,
-      "passHash": "f60a265f972da34c60dffb1b8c414ef73373716d680e7a654f2dc1729e3b5155",
-      "status": "active",
-      "deviceMode": "open",
-      "devices": [],
-      "note": "????A",
-      "createdAt": 1796475579811
-    }
-  ],
-  "signature": "0P0UZX/EzZrMVF75gMFUG9/Y/ZROi/dxeNFX2wDvN8Oto7iyk7pmnMLZ2G43MZl88VOd1IYXibs+PbITu4W/Dg=="
+  "issuedAt": 1796477773380,
+  "accounts": [],
+  "signature": "3m/EdHuAyJc1M3x0qNXpoRyWM4J5e73ZmWMekQoHEOHStixHRj/rE01MEbRwwS+Y6VBDLRL0Y/P8pIfGDg+tBw=="
 }
