@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "issuedAt": 1796528363314,
+  "issuedAt": 1796528425531,
   "accounts": [
     {
       "username": "px-b15469",
       "salt": "f5278c7121a51829b097d6517ca49083",
       "iterations": 120000,
       "passHash": "a5f55105457ba90df9af193daa30828bcf3a7c70649a5e3e0e09e280ce5d47ff",
-      "status": "active",
+      "status": "banned",
       "deviceMode": "open",
       "devices": [],
       "note": "",
@@ -43,5 +43,5 @@
     "status": "active",
     "updatedAt": 1796478695161
   },
-  "signature": "c07ODSWO8W0dLNLnfbkuXFrXrj8Pxh50e02biay7farBCMGI8zafgp8iIoHkU7AeI1QCwqID4GT1ajHfZ4p2Cg=="
+  "signature": "5+7HKXVngDnjSeFARS+SRaLhUOQ3VswMMeTmKki9WHOwm7zCnoxlg6LDnQ+nkvh+fQ3X7cVjXOgOFHQFPkdiDg=="
 }
